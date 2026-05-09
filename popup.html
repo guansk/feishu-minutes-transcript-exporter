@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>飞书妙记逐字稿导出助手</title>
+    <link rel="stylesheet" href="popup.css">
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1>飞书妙记逐字稿导出助手</h1>
+        <p id="page-status">检查当前页面...</p>
+      </header>
+
+      <section class="controls">
+        <button id="start" type="button">开始采集</button>
+        <button id="stop" type="button" class="secondary">停止</button>
+      </section>
+
+      <section class="progress">
+        <div class="progress-bar">
+          <div id="progress-fill"></div>
+        </div>
+        <div id="progress-text">未开始</div>
+      </section>
+
+      <section class="downloads">
+        <button id="download-txt" type="button" class="secondary">导出 TXT</button>
+        <button id="download-json" type="button" class="secondary">导出 JSON</button>
+      </section>
+
+      <p id="message" role="status"></p>
+    </main>
+    <script src="popup.js"></script>
+  </body>
+</html>

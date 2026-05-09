@@ -1,0 +1,38 @@
+{
+  "manifest_version": 3,
+  "name": "飞书妙记逐字稿导出助手",
+  "version": "0.1.0",
+  "description": "将当前有权限查看的飞书妙记文字记录导出为 TXT 或 JSON，便于整理会议纪要和留档。",
+  "permissions": ["activeTab", "scripting", "downloads"],
+  "host_permissions": [
+    "https://*.feishu.cn/minutes/*",
+    "https://*.larksuite.com/minutes/*"
+  ],
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "action": {
+    "default_title": "导出飞书妙记逐字稿",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png"
+    }
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://*.feishu.cn/minutes/*",
+        "https://*.larksuite.com/minutes/*"
+      ],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+.DS_Store
+__MACOSX/
+
+# Packaged extension builds
+*.zip
+release/
+
+# Local editor files
+.idea/
+.vscode/
+*.swp
+*.swo
